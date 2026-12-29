@@ -1,4 +1,5 @@
 // Button & Broom entry point, adapted by the entrant from the kit starter:
+// deterministic packaging: game/ + screenshots/ + dossier, no network
 // hands the curling game (game/) and its screenshots to /output with a
 // dossier the judge reads. The game itself is game/index.html (sheet,
 // physics, sweeping, AI skip and scoring in one page); this file only
